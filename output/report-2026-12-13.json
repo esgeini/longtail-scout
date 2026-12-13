@@ -1,0 +1,919 @@
+{
+  "tool": "LongTail Scout",
+  "version": "1.0.0",
+  "runStartedUtc": "2026-12-13T02:04:29.118Z",
+  "runStartedWib": "2026-12-13, 09:04",
+  "sources": {
+    "coingecko": [
+      "/onchain/networks/solana/new_pools",
+      "/onchain/networks/solana/trending_pools",
+      "/search/trending"
+    ],
+    "dexscreener": [
+      "/latest/dex/tokens/{mint}"
+    ],
+    "solanaRpc": "https://api.mainnet-beta.solana.com"
+  },
+  "coingeckoErrors": [
+    "trending_pools: HTTP 401 Unauthorized (rate limit suspected)"
+  ],
+  "rpcReachable": false,
+  "candidatesConsidered": 18,
+  "candidatesScored": 12,
+  "trendingCoinsContext": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1
+    },
+    {
+      "name": "Pons",
+      "symbol": "PONS",
+      "rank": 225
+    },
+    {
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "rank": 139
+    },
+    {
+      "name": "EVAA Protocol",
+      "symbol": "EVAA",
+      "rank": 905
+    },
+    {
+      "name": "Pi Network",
+      "symbol": "PI",
+      "rank": 84
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "mint": "6AgTMWZCFRYUUS32vCThHkTz22uSSameXmEs8V8tcdJM",
+      "symbol": "PANIC",
+      "name": "Bitcoin Panic",
+      "score": 55,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "Watch",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $2.4K"
+        },
+        "volume": {
+          "pts": 20,
+          "max": 20,
+          "note": "24h vol $1.8K (0.75x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 10,
+          "max": 10,
+          "note": "24h +72.0%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000003515,
+      "liquidityUsd": 2401.66714052345,
+      "volumeH24Usd": 1794.36,
+      "volumeH6Usd": 1794.36,
+      "fdvUsd": 3515.34,
+      "marketCapUsd": 3515.34,
+      "priceChangeH24Pct": 72.04,
+      "priceChangeM5Pct": 72.04,
+      "buysH24": 30,
+      "sellsH24": 28,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.019486944444444446,
+      "poolCreatedAt": "2026-12-13T02:03:58Z",
+      "poolAddress": "9PWKZjMn8imesftxA7XL1N5yCvC4cNRZQVXaPn2AgrP4",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/6AgTMWZCFRYUUS32vCThHkTz22uSSameXmEs8V8tcdJM",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/9PWKZjMn8imesftxA7XL1N5yCvC4cNRZQVXaPn2AgrP4",
+        "solscan": "https://solscan.io/token/6AgTMWZCFRYUUS32vCThHkTz22uSSameXmEs8V8tcdJM",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/6AgTMWZCFRYUUS32vCThHkTz22uSSameXmEs8V8tcdJM"
+      }
+    },
+    {
+      "rank": 2,
+      "mint": "JBnFWH6a6HSABPtPo8MaxJVQ7UvBuyU5xQqGyugNpump",
+      "symbol": "Credit",
+      "name": "Credit",
+      "score": 55,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "Watch",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $1.8K"
+        },
+        "volume": {
+          "pts": 20,
+          "max": 20,
+          "note": "24h vol $1.2K (0.68x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 10,
+          "max": 10,
+          "note": "24h +29.9%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000002292,
+      "liquidityUsd": 1801.1881,
+      "volumeH24Usd": 1232.47,
+      "volumeH6Usd": 1232.47,
+      "fdvUsd": 2292.64,
+      "marketCapUsd": 2292.64,
+      "priceChangeH24Pct": 29.85,
+      "priceChangeM5Pct": 29.85,
+      "buysH24": 19,
+      "sellsH24": 21,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.023931388888888887,
+      "poolCreatedAt": "2026-12-13T02:03:42Z",
+      "poolAddress": "6AthfXPKKy8biVHcMXU4TCHjzBKy5erp8NNZwfjtXBdy",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/JBnFWH6a6HSABPtPo8MaxJVQ7UvBuyU5xQqGyugNpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/6AthfXPKKy8biVHcMXU4TCHjzBKy5erp8NNZwfjtXBdy",
+        "solscan": "https://solscan.io/token/JBnFWH6a6HSABPtPo8MaxJVQ7UvBuyU5xQqGyugNpump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/JBnFWH6a6HSABPtPo8MaxJVQ7UvBuyU5xQqGyugNpump"
+      }
+    },
+    {
+      "rank": 3,
+      "mint": "DqbZXByFC4B6VWDpyK2LdNhqJywLserKjVf4GrPBxtkb",
+      "symbol": "CALYPSO",
+      "name": "Claudeligula",
+      "score": 55,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "Watch",
+      "components": {
+        "liquidity": {
+          "pts": 10,
+          "max": 25,
+          "note": "liquidity $7.5K"
+        },
+        "volume": {
+          "pts": 15,
+          "max": 20,
+          "note": "24h vol $1.6K (0.21x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 10,
+          "max": 10,
+          "note": "24h +14.2%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000004065,
+      "liquidityUsd": 7480.29,
+      "volumeH24Usd": 1558.86,
+      "volumeH6Usd": 1558.86,
+      "fdvUsd": 4066,
+      "marketCapUsd": 4066,
+      "priceChangeH24Pct": 14.15,
+      "priceChangeM5Pct": 14.15,
+      "buysH24": 99,
+      "sellsH24": 18,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.024764722222222223,
+      "poolCreatedAt": "2026-12-13T02:03:39Z",
+      "poolAddress": "7aEG3sgTn7hzzztwFrw8fERmGRSSrd5sDmwNErh9hXSz",
+      "dex": "pumpswap",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/DqbZXByFC4B6VWDpyK2LdNhqJywLserKjVf4GrPBxtkb",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/7aEG3sgTn7hzzztwFrw8fERmGRSSrd5sDmwNErh9hXSz",
+        "solscan": "https://solscan.io/token/DqbZXByFC4B6VWDpyK2LdNhqJywLserKjVf4GrPBxtkb",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/DqbZXByFC4B6VWDpyK2LdNhqJywLserKjVf4GrPBxtkb"
+      }
+    },
+    {
+      "rank": 4,
+      "mint": "7n1Eq4hR23fEyHnGWum8gnmWqsWPWh5zDWm4Z6kwpump",
+      "symbol": "socialball",
+      "name": "socialball",
+      "score": 50,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "Watch",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $2.7K"
+        },
+        "volume": {
+          "pts": 20,
+          "max": 20,
+          "note": "24h vol $5.4K (1.98x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 2m"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "24h +121.0%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000003785,
+      "liquidityUsd": 2710.4113,
+      "volumeH24Usd": 5369.47,
+      "volumeH6Usd": 5369.47,
+      "fdvUsd": 3785.24,
+      "marketCapUsd": 3785.24,
+      "priceChangeH24Pct": 121,
+      "priceChangeM5Pct": 121,
+      "buysH24": 108,
+      "sellsH24": 80,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.02532027777777778,
+      "poolCreatedAt": "2026-12-13T02:03:37Z",
+      "poolAddress": "3w8YMdCWLHeJQ2MSZJtVfZgRzScMjQeAHnm4mB9z8A94",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/7n1Eq4hR23fEyHnGWum8gnmWqsWPWh5zDWm4Z6kwpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/3w8YMdCWLHeJQ2MSZJtVfZgRzScMjQeAHnm4mB9z8A94",
+        "solscan": "https://solscan.io/token/7n1Eq4hR23fEyHnGWum8gnmWqsWPWh5zDWm4Z6kwpump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/7n1Eq4hR23fEyHnGWum8gnmWqsWPWh5zDWm4Z6kwpump"
+      }
+    },
+    {
+      "rank": 5,
+      "mint": "DpdRS8QbocKMQAQUa9xtJ24x6s3FM4P5pqoubSjTpump",
+      "symbol": "Adapt",
+      "name": "Adapt WSOP",
+      "score": 45,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "High risk",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $3.0K"
+        },
+        "volume": {
+          "pts": 15,
+          "max": 20,
+          "note": "24h vol $1.0K (0.34x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "24h +168.0%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000005251,
+      "liquidityUsd": 3029.02860817371,
+      "volumeH24Usd": 1037.49,
+      "volumeH6Usd": 1037.49,
+      "fdvUsd": 5251.15,
+      "marketCapUsd": 5251.15,
+      "priceChangeH24Pct": 168,
+      "priceChangeM5Pct": 168,
+      "buysH24": 44,
+      "sellsH24": 11,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.0200425,
+      "poolCreatedAt": "2026-12-13T02:03:56Z",
+      "poolAddress": "AQxFYYpBNoLGJdJ5ts7THXL81TAFkcorRTwssZtu1BYH",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/DpdRS8QbocKMQAQUa9xtJ24x6s3FM4P5pqoubSjTpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/AQxFYYpBNoLGJdJ5ts7THXL81TAFkcorRTwssZtu1BYH",
+        "solscan": "https://solscan.io/token/DpdRS8QbocKMQAQUa9xtJ24x6s3FM4P5pqoubSjTpump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/DpdRS8QbocKMQAQUa9xtJ24x6s3FM4P5pqoubSjTpump"
+      }
+    },
+    {
+      "rank": 6,
+      "mint": "4mibaPZiXqbZ835oNQrH662VYW4FE88TGVH2w8k8pump",
+      "symbol": "CLARITY",
+      "name": "Post Nut Clarity",
+      "score": 45,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "High risk",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $1.9K"
+        },
+        "volume": {
+          "pts": 15,
+          "max": 20,
+          "note": "24h vol $762.68 (0.39x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "24h +106.0%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000004254,
+      "liquidityUsd": 1936.05353398801,
+      "volumeH24Usd": 762.68,
+      "volumeH6Usd": 762.68,
+      "fdvUsd": 4254.93,
+      "marketCapUsd": 4254.93,
+      "priceChangeH24Pct": 106,
+      "priceChangeM5Pct": 106,
+      "buysH24": 13,
+      "sellsH24": 2,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.020320277777777777,
+      "poolCreatedAt": "2026-12-13T02:03:55Z",
+      "poolAddress": "CVhEc2BfBSneoEvq9SyYzM2uCXuC1YNEUpthRmMzUtqZ",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/4mibaPZiXqbZ835oNQrH662VYW4FE88TGVH2w8k8pump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/CVhEc2BfBSneoEvq9SyYzM2uCXuC1YNEUpthRmMzUtqZ",
+        "solscan": "https://solscan.io/token/4mibaPZiXqbZ835oNQrH662VYW4FE88TGVH2w8k8pump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/4mibaPZiXqbZ835oNQrH662VYW4FE88TGVH2w8k8pump"
+      }
+    },
+    {
+      "rank": 7,
+      "mint": "Dzkr9MwYE7f3aQ115zYzVDNqP69nTy66EMEFZPCQfda2",
+      "symbol": "Uffo",
+      "name": "Uffo",
+      "score": 45,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "High risk",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $2.2K"
+        },
+        "volume": {
+          "pts": 10,
+          "max": 20,
+          "note": "24h vol $127.57 (0.06x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 10,
+          "max": 10,
+          "note": "24h +12.6%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000001201,
+      "liquidityUsd": 2194.41,
+      "volumeH24Usd": 127.57,
+      "volumeH6Usd": 127.57,
+      "fdvUsd": 1202,
+      "marketCapUsd": 1202,
+      "priceChangeH24Pct": 12.63,
+      "priceChangeM5Pct": 12.63,
+      "buysH24": 2,
+      "sellsH24": 0,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.0225425,
+      "poolCreatedAt": "2026-12-13T02:03:47Z",
+      "poolAddress": "8sxnKTiLzLXzUcggabdGYYvyJtQQxRrM3x75KFsEbdx9",
+      "dex": "orca",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/Dzkr9MwYE7f3aQ115zYzVDNqP69nTy66EMEFZPCQfda2",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/8sxnKTiLzLXzUcggabdGYYvyJtQQxRrM3x75KFsEbdx9",
+        "solscan": "https://solscan.io/token/Dzkr9MwYE7f3aQ115zYzVDNqP69nTy66EMEFZPCQfda2",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/Dzkr9MwYE7f3aQ115zYzVDNqP69nTy66EMEFZPCQfda2"
+      }
+    },
+    {
+      "rank": 8,
+      "mint": "8C178MWp2zYHf1sZuC1iUqtH86sntB2h45vimU8mpump",
+      "symbol": "jewdog",
+      "name": "jewdog",
+      "score": 45,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "High risk",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $2.5K"
+        },
+        "volume": {
+          "pts": 10,
+          "max": 20,
+          "note": "24h vol $246.63 (0.10x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 2m"
+        },
+        "trend": {
+          "pts": 10,
+          "max": 10,
+          "note": "24h -5.9%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000003062,
+      "liquidityUsd": 2478.87,
+      "volumeH24Usd": 246.63,
+      "volumeH6Usd": 246.63,
+      "fdvUsd": 3062.93,
+      "marketCapUsd": 3062.93,
+      "priceChangeH24Pct": -5.89,
+      "priceChangeM5Pct": -5.89,
+      "buysH24": 2,
+      "sellsH24": 3,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.025875833333333334,
+      "poolCreatedAt": "2026-12-13T02:03:35Z",
+      "poolAddress": "DnVLxq5wMg7Akhfb5tuzjNjgqAvfkzqWCyN8Uski5NPa",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/8C178MWp2zYHf1sZuC1iUqtH86sntB2h45vimU8mpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/DnVLxq5wMg7Akhfb5tuzjNjgqAvfkzqWCyN8Uski5NPa",
+        "solscan": "https://solscan.io/token/8C178MWp2zYHf1sZuC1iUqtH86sntB2h45vimU8mpump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/8C178MWp2zYHf1sZuC1iUqtH86sntB2h45vimU8mpump"
+      }
+    },
+    {
+      "rank": 9,
+      "mint": "34HraRnuUqnaSYMFc4XBeiSbxunkRtGq16PsBfzhpump",
+      "symbol": "NOTOSHI",
+      "name": "Notoshi",
+      "score": 40,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "High risk",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $1.3K"
+        },
+        "volume": {
+          "pts": 5,
+          "max": 20,
+          "note": "24h vol $14.11 (0.01x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 10,
+          "max": 10,
+          "note": "24h 0.0%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000001627,
+      "liquidityUsd": 1284.75505689582,
+      "volumeH24Usd": 14.11,
+      "volumeH6Usd": 14.11,
+      "fdvUsd": 1627.91,
+      "marketCapUsd": 1627.91,
+      "priceChangeH24Pct": 0,
+      "priceChangeM5Pct": 0,
+      "buysH24": 1,
+      "sellsH24": 0,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.019486944444444446,
+      "poolCreatedAt": "2026-12-13T02:03:58Z",
+      "poolAddress": "HvookB6cE9woxT9bX9zCpLfXzRNdKEPNfzcwMdb2UEgG",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/34HraRnuUqnaSYMFc4XBeiSbxunkRtGq16PsBfzhpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/HvookB6cE9woxT9bX9zCpLfXzRNdKEPNfzcwMdb2UEgG",
+        "solscan": "https://solscan.io/token/34HraRnuUqnaSYMFc4XBeiSbxunkRtGq16PsBfzhpump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/34HraRnuUqnaSYMFc4XBeiSbxunkRtGq16PsBfzhpump"
+      }
+    },
+    {
+      "rank": 10,
+      "mint": "7W688fdLHMzz1LG1MLttz5bsfz5fLwfmenDpSkC8vg6D",
+      "symbol": "RIVFIN",
+      "name": "Rivet Finch",
+      "score": 40,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "High risk",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $1.3K"
+        },
+        "volume": {
+          "pts": 5,
+          "max": 20,
+          "note": "24h vol $2.56 (0.00x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 10,
+          "max": 10,
+          "note": "24h +0.3%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000001606,
+      "liquidityUsd": 1276.9338,
+      "volumeH24Usd": 2.56,
+      "volumeH6Usd": 2.56,
+      "fdvUsd": 1606.27,
+      "marketCapUsd": 1606.27,
+      "priceChangeH24Pct": 0.29,
+      "priceChangeM5Pct": 0.29,
+      "buysH24": 3,
+      "sellsH24": 0,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.0225425,
+      "poolCreatedAt": "2026-12-13T02:03:47Z",
+      "poolAddress": "7w8gVJG2DtF4xuM5fbajNZgrqSjeHfepzFgJqrFH4o2R",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/7W688fdLHMzz1LG1MLttz5bsfz5fLwfmenDpSkC8vg6D",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/7w8gVJG2DtF4xuM5fbajNZgrqSjeHfepzFgJqrFH4o2R",
+        "solscan": "https://solscan.io/token/7W688fdLHMzz1LG1MLttz5bsfz5fLwfmenDpSkC8vg6D",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/7W688fdLHMzz1LG1MLttz5bsfz5fLwfmenDpSkC8vg6D"
+      }
+    },
+    {
+      "rank": 11,
+      "mint": "59Tcfrc5oFEuNhHwSTqwJfGtMCWPkSVCaHheWYP2pump",
+      "symbol": "BEAT",
+      "name": "Big Extra Anal Trainee",
+      "score": 40,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "High risk",
+      "components": {
+        "liquidity": {
+          "pts": 5,
+          "max": 25,
+          "note": "liquidity $1.3K"
+        },
+        "volume": {
+          "pts": 10,
+          "max": 20,
+          "note": "24h vol $139.42 (0.11x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 1m"
+        },
+        "trend": {
+          "pts": 5,
+          "max": 10,
+          "note": "24h +186.0%"
+        },
+        "risk": {
+          "pts": 20,
+          "max": 20,
+          "note": "2 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 0.000004699,
+      "liquidityUsd": 1289.3092,
+      "volumeH24Usd": 139.42,
+      "volumeH6Usd": 139.42,
+      "fdvUsd": 4699.03,
+      "marketCapUsd": 4699.03,
+      "priceChangeH24Pct": 186,
+      "priceChangeM5Pct": 186,
+      "buysH24": 19,
+      "sellsH24": 10,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.024209166666666667,
+      "poolCreatedAt": "2026-12-13T02:03:41Z",
+      "poolAddress": "A84ozmNccdN6S7gPTZEdRNRcMac2dmkMVZpwiz5aHn9f",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/59Tcfrc5oFEuNhHwSTqwJfGtMCWPkSVCaHheWYP2pump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/A84ozmNccdN6S7gPTZEdRNRcMac2dmkMVZpwiz5aHn9f",
+        "solscan": "https://solscan.io/token/59Tcfrc5oFEuNhHwSTqwJfGtMCWPkSVCaHheWYP2pump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/59Tcfrc5oFEuNhHwSTqwJfGtMCWPkSVCaHheWYP2pump"
+      }
+    },
+    {
+      "rank": 12,
+      "mint": "AEy5SJx6pYpfyv3oesoTYEzCSz54GBR1GnCSR5MLpump",
+      "symbol": "WEEDLEDIK",
+      "name": "WeedleDick",
+      "score": 20,
+      "scoreMaxPossibleThisRun": 85,
+      "verdict": "Avoid / skip",
+      "components": {
+        "liquidity": {
+          "pts": 0,
+          "max": 25,
+          "note": "liquidity $170.07"
+        },
+        "volume": {
+          "pts": 20,
+          "max": 20,
+          "note": "24h vol $413.75 (2.43x liquidity)"
+        },
+        "holders": {
+          "pts": 0,
+          "max": 15,
+          "note": "holder data unavailable (Solana RPC unreachable in this run)"
+        },
+        "age": {
+          "pts": 0,
+          "max": 10,
+          "note": "pool age 2m"
+        },
+        "trend": {
+          "pts": 0,
+          "max": 10,
+          "note": "24h -88.3%"
+        },
+        "risk": {
+          "pts": 0,
+          "max": 20,
+          "note": "5 flag(s) listed below"
+        }
+      },
+      "flags": [
+        "pool is less than 1 hour old",
+        "down -88% in 24h",
+        "down -88% in 5 min — dumping",
+        "liquidity under $1,000 ($170.07)",
+        "mint authority status unknown (Solana RPC unreachable)"
+      ],
+      "priceUsd": 1.901e-7,
+      "liquidityUsd": 170.0695,
+      "volumeH24Usd": 413.75,
+      "volumeH6Usd": 413.75,
+      "fdvUsd": 190.16,
+      "marketCapUsd": 190.16,
+      "priceChangeH24Pct": -88.29,
+      "priceChangeM5Pct": -88.29,
+      "buysH24": 51,
+      "sellsH24": 41,
+      "supply": null,
+      "top10HoldersSharePct": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "poolAgeHours": 0.025875833333333334,
+      "poolCreatedAt": "2026-12-13T02:03:35Z",
+      "poolAddress": "B6ZCnsVkdZ2yLGEt9YXh12bWkyMHHBa1pHTTaeP3NzBh",
+      "dex": "pumpfun",
+      "dexViaPoolAddress": false,
+      "source": "coingecko:new_pools",
+      "rpcError": "fetch failed",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/AEy5SJx6pYpfyv3oesoTYEzCSz54GBR1GnCSR5MLpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/B6ZCnsVkdZ2yLGEt9YXh12bWkyMHHBa1pHTTaeP3NzBh",
+        "solscan": "https://solscan.io/token/AEy5SJx6pYpfyv3oesoTYEzCSz54GBR1GnCSR5MLpump",
+        "coingecko": "https://www.coingecko.com/en/coins/solana/contract/AEy5SJx6pYpfyv3oesoTYEzCSz54GBR1GnCSR5MLpump"
+      }
+    }
+  ]
+}
